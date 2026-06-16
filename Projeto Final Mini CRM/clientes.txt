@@ -1,3 +1,0 @@
-1;dc;dc.com;31293i;Prospecção;false;demorou muito
-2;teste;teste2;TESTE;Prospecção;true;N/A
-3;MUNDO;MUNDO;OI;Prospecção;false;N/A
